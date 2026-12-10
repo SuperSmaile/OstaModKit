@@ -1,0 +1,3 @@
+# files the mod writes for itself in the game folder
+*.log
+mod/*/cmd.txt

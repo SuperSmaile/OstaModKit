@@ -1,0 +1,11 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "LarpTools",
+	"Description": "Editor helpers for building Osta stub classes and mod assets from Python (SCS GUIDs, inherited component overrides).",
+	"Category": "Editor",
+	"CreatedBy": "LARP-Together",
+	"CanContainContent": false,
+	"Modules": [ { "Name": "LarpTools", "Type": "Editor", "LoadingPhase": "Default" } ]
+}

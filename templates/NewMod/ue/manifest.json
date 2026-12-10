@@ -1,0 +1,53 @@
+{
+ "mod": "{{ASSETS}}",
+ "chunk": {{CHUNK}},
+ "textures": [],
+ "materials": [],
+ "meshes": [
+  {
+   "name": "SM_{{ITEM}}",
+   "folder": "Meshes",
+   "file": "source/meshes/SM_{{ITEM}}.glb",
+   "slots": [
+    {"name": "Wood", "material": "/Game/Materials/FurnitureWood2.FurnitureWood2"}
+   ],
+   "lightmap_index": 1,
+   "collision": {
+    "trace": 0,
+    "hulls": [],
+    "boxes": [{"center": [0, 0, 0], "size": [40, 30, 30], "rotation": [0, 0, 0]}]
+   }
+  }
+ ],
+ "blueprints": [
+  {
+   "name": "{{ITEM}}",
+   "folder": "Items",
+   "parent": "/Game/Items/ItemParent",
+   "inherited": {
+    "RootMesh": {
+     "StaticMesh": "/Game/Mods/{{ASSETS}}/Meshes/SM_{{ITEM}}.SM_{{ITEM}}",
+     "OverrideMaterials": ["/Game/Materials/FurnitureWood2.FurnitureWood2"]
+    }
+   },
+   "components": [],
+   "defaults": {
+    "ItemName": "Wooden crate",
+    "DefaultPrice": 2500,
+    "PickUpSounds": "/Game/Sound/PickUp.PickUp",
+    "DropSounds": "/Game/Sound/MediumDrop.MediumDrop",
+    "UseSounds": "/Game/Sound/PickUp.PickUp",
+    "AttachSound": "/Game/Sound/PickUp.PickUp",
+    "DetachSound": "/Game/Sound/PickUp.PickUp",
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Durability": 100,
+    "MaxDurability": 100,
+    "DurabilityAffectsPrice": true,
+    "ShippingBoxModel": "/Game/Meshes/Box/20x30Box.20x30Box",
+    "IncompletePriceModifier": 50,
+    "PartsChanceMultiplier": 1.0
+   }
+  }
+ ]
+}

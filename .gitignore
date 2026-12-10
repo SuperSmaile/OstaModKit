@@ -1,0 +1,20 @@
+# machine-specific paths, written by setup
+sdk.config.json
+
+# build output and scratch space
+work/
+tools/Extract/bin/
+tools/Extract/obj/
+
+# Unreal generates these
+ue/Osta/Build/
+ue/Osta/Binaries/
+ue/Osta/Content/
+ue/Osta/DerivedDataCache/
+ue/Osta/Intermediate/
+ue/Osta/Saved/
+ue/Osta/Plugins/
+ue/LarpTools/Binaries/
+ue/LarpTools/Intermediate/
+*.sln
+.vs/
